@@ -1,0 +1,22 @@
+{
+  "name": "simple-nodejs-app",
+  "version": "1.0.0",
+  "description": "A simple Node.js web application with tests",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "test": "jest",
+    "test:watch": "jest --watch",
+    "dev": "node --watch server.js"
+  },
+  "dependencies": {
+    "express": "^4.18.2"
+  },
+  "devDependencies": {
+    "jest": "^29.7.0",
+    "supertest": "^6.3.3"
+  },
+  "keywords": ["nodejs", "express", "web"],
+  "author": "",
+  "license": "MIT"
+}
